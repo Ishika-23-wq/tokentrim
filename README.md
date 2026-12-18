@@ -6,10 +6,12 @@
 - **Demo Video:** `[TODO: Add 1-2 min Loom/YouTube demo video link]`
 
 ## Screenshots
-> `[TODO: Add 3+ screenshots from the live deployed app before final submission]`
-> 1. Plain-English intake + review-and-edit form with `Inferred` badges (`docs/screenshots/01-intake.png`)
-> 2. Instant cost breakdown + lever waterfall chart + Top 3 model options (`docs/screenshots/02-results.png`)
-> 3. Public shareable report `/r/[id]` & dynamic Open Graph social preview (`docs/screenshots/03-share-og.png`)
+1. **Plain-English Intake & Review Form** (`docs/screenshots/01-intake-workbench.png`)
+   ![Plain-English Intake and Workbench](docs/screenshots/01-intake-workbench.png)
+2. **Instant Cost Breakdown, Waterfall Chart & Top 3 Options** (`docs/screenshots/02-shared-report.png`)
+   ![Shared Report Breakdown](docs/screenshots/02-shared-report.png)
+3. **Dynamic Open Graph Social Share Card (`/r/[id]/opengraph-image`)** (`docs/screenshots/03-og-card.png`)
+   ![Dynamic Open Graph Card](docs/screenshots/03-og-card.png)
 
 ## Quick Start (Local Development)
 
